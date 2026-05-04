@@ -1,0 +1,39 @@
+# Ignore compiled binary files
+
+        *.exe
+
+        *.o
+
+         # Ignore IDE-specific files and folders
+
+        .vscode/
+
+        .idea/
+
+         # Ignore log files
+
+        *.log
+
+        # Ignore npm dependencies folder
+
+        /node_modules/
+
+        # Ignore temporary files
+
+        *.tmp
+
+        # Ignore sensitive information
+
+        config.ini
+
+         # Ignore specific files in a directory
+
+        docs/secret.txt
+
+         # Ignore all files in a directory
+
+        temp/*
+
+        # Ignore files with a specific extension
+
+        *.bak
